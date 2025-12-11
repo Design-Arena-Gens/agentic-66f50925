@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', monospace;
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+.hud {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.hud h3 {
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.hotbar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+  z-index: 1000;
+}
+
+.hotbar-slot {
+  width: 60px;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 3px solid #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  padding: 5px;
+  word-wrap: break-word;
+}
+
+.hotbar-slot.active {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.hotbar-slot:hover {
+  border-color: #fff;
+}
+
+.instructions {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 12px;
+  max-width: 250px;
+}
+
+.instructions h4 {
+  color: #ffcc00;
+  margin-bottom: 8px;
+}
+
+.instructions p {
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+canvas {
+  display: block;
+}
